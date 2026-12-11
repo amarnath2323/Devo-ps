@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Monolithic Architecture</title>
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f4f6f9;
+}
+h1 { color: #243b64; }
+.box {
+  padding: 20px;
+  margin: 20px auto;
+  width: 350px;
+  border-radius: 12px;
+  font-weight: bold;
+  box-shadow: 0 3px 8px #bbb;
+}
+.user { background: #dae8fc; }
+.ui { background: #d5e8d4; }
+.app { background: #ffe6cc; width: 450px; }
+.db { background: #e1d5e7; }
+.arrow { font-size: 30px; color: #555; }
+</style>
+</head>
+<body>
+
+<h1>Monolithic Architecture</h1>
+
+<div class="box user">User / Client</div>
+<div class="arrow">↓</div>
+
+<div class="box ui">Presentation Layer (UI)</div>
+<div class="arrow">↓</div>
+
+<div class="box app">
+  Single Monolithic Application
+  <hr>
+  Authentication<br>
+  Business Logic<br>
+  Order Management<br>
+  Payment Processing<br>
+  Reports
+</div>
+
+<div class="arrow">↓</div>
+
+<div class="box db">Single Shared Database</div>
+
+</body>
+</html>

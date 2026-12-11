@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Microservices Architecture</title>
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f4f6f9;
+}
+h1 { color: #243b64; }
+.box {
+  padding: 18px;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 3px 8px #bbb;
+}
+.user, .frontend {
+  width: 300px;
+  margin: 20px auto;
+}
+.user { background: #dae8fc; }
+.frontend { background: #d5e8d4; }
+.services {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 30px;
+}
+.service {
+  background: #ffe6cc;
+  width: 190px;
+}
+.database {
+  background: #e1d5e7;
+  width: 190px;
+}
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.arrow { font-size: 25px; }
+</style>
+</head>
+<body>
+
+<h1>Microservices Architecture</h1>
+
+<div class="box user">User / Client</div>
+<div class="arrow">↓</div>
+<div class="box frontend">Web / Mobile Frontend</div>
+<div class="arrow">↓</div>
+
+<div class="services">
+
+  <div class="column">
+    <div class="box service">Authentication Service</div>
+    <div class="arrow">↓</div>
+    <div class="box database">Authentication DB</div>
+  </div>
+
+  <div class="column">
+    <div class="box service">Order Service</div>
+    <div class="arrow">↓</div>
+    <div class="box database">Order DB</div>
+  </div>
+
+  <div class="column">
+    <div class="box service">Payment Service</div>
+    <div class="arrow">↓</div>
+    <div class="box database">Payment DB</div>
+  </div>
+
+  <div class="column">
+    <div class="box service">Inventory Service</div>
+    <div class="arrow">↓</div>
+    <div class="box database">Inventory DB</div>
+  </div>
+
+</div>
+</body>
+</html>

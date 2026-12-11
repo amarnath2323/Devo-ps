@@ -1,0 +1,38 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="architecture-comparison" name="Architecture Comparison">
+    <mxGraphModel dx="1596" dy="1123" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4F8FF;strokeColor=#7EA6E0;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="760" width="490" x="530" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="h1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=19;fontStyle=1;fontColor=#174A8B;" value="1. MONOLITHIC ARCHITECTURE" vertex="1">
+          <mxGeometry height="40" width="440" x="555" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="u1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5B8DEF;fontSize=15;fontStyle=1;" value="User / Client" vertex="1">
+          <mxGeometry height="55" width="170" x="690" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBFF;strokeColor=#4F83CC;strokeWidth=2;fontSize=15;spacing=10;" value="&lt;b&gt;Single Monolithic Application&lt;/b&gt;&lt;br&gt;&lt;br&gt;UI / Presentation Layer&lt;br&gt;Business Logic Layer&lt;br&gt;Data Access Layer" vertex="1">
+          <mxGeometry height="220" width="340" x="605" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="u1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#526581;strokeWidth=2;" target="m1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="m1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#526581;strokeWidth=2;" target="5ZzCI4Dsfa10EyygI4dA-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="275.0000000000002" y="645" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#526581;strokeWidth=2;" target="s22">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="800" y="260" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5ZzCI4Dsfa10EyygI4dA-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 15px; font-weight: 700;&quot;&gt;Central Database&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="220" x="665" y="680" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

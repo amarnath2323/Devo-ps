@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>API Gateway Architecture</title>
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f4f6f9;
+}
+h1 { color: #243b64; }
+.box {
+  padding: 18px;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 3px 8px #bbb;
+}
+.user {
+  width: 250px;
+  margin: 20px auto;
+  background: #dae8fc;
+}
+.gateway {
+  width: 400px;
+  margin: 20px auto;
+  background: #ffe6cc;
+}
+.services {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 30px;
+}
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.service {
+  width: 190px;
+  background: #d5e8d4;
+}
+.database {
+  width: 190px;
+  background: #e1d5e7;
+}
+.arrow { font-size: 25px; }
+</style>
+</head>
+<body>
+
+<h1>API Gateway Architecture</h1>
+
+<div class="box user">User / Client</div>
+<div class="arrow">↓</div>
+
+<div class="box gateway">
+  API GATEWAY
+  <hr>
+  Request Routing<br>
+  Authentication<br>
+  Rate Limiting<br>
+  Request Validation
+</div>
+
+<div class="arrow">↓</div>
+
+<div class="services">
+
+  <div class="column">
+    <div class="box service">Authentication Service</div>
+    <div class="arrow">↓</div>
+    <div class="box database">Authentication DB</div>
+  </div>
+
+  <div class="column">
+    <div class="box service">Order Service</div>
+    <div class="arrow">↓</div>
+    <div class="box database">Order DB</div>
+  </div>
+
+  <div class="column">
+    <div class="box service">Payment Service</div>
+    <div class="arrow">↓</div>
+    <div class="box database">Payment DB</div>
+  </div>
+
+  <div class="column">
+    <div class="box service">Inventory Service</div>
+    <div class="arrow">↓</div>
+    <div class="box database">Inventory DB</div>
+  </div>
+
+</div>
+</body>
+</html>
